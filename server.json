@@ -3,8 +3,17 @@
   "name": "com.fileverity/mcp",
   "title": "Fileverity",
   "description": "Check text, images, documents and voice recordings for AI generation and tampering.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://fileverity.com/en/mcp",
+  "icons": [
+    {
+      "src": "https://fileverity.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Fileverity/fileverity-mcp",
     "source": "github"
