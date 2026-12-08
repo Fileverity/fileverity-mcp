@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "fileverity": {
+      "type": "streamable-http",
+      "url": "https://mcp.fileverity.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://fileverity.com/oauth/authorize",
+            "tokenUrl": "https://fileverity.com/oauth/token",
+            "client": { "mode": "cimd" }
+          }
+        }
+      }
+    }
+  }
+}

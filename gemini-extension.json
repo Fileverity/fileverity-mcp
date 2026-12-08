@@ -1,0 +1,10 @@
+{
+  "name": "fileverity",
+  "version": "1.0.1",
+  "description": "Check text, images, documents and voice recordings for AI generation and tampering with Fileverity.",
+  "mcpServers": {
+    "fileverity": {
+      "httpUrl": "https://mcp.fileverity.com/mcp"
+    }
+  }
+}

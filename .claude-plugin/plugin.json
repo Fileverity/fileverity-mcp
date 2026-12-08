@@ -1,0 +1,10 @@
+{
+  "name": "fileverity",
+  "version": "1.0.1",
+  "description": "Check text, images, documents and voice recordings for AI generation and tampering with Fileverity.",
+  "author": { "name": "Entogo Inc.", "email": "hello@fileverity.com", "url": "https://fileverity.com" },
+  "homepage": "https://fileverity.com/en/mcp",
+  "repository": "https://github.com/Fileverity/fileverity-mcp",
+  "license": "MIT",
+  "keywords": ["ai-detection", "document-verification", "image-forensics", "deepfake", "plagiarism"]
+}
