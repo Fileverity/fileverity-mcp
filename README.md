@@ -112,6 +112,7 @@ See the [privacy policy](https://fileverity.com/en/legal/privacy) and the [terms
 | `gemini-extension.json` | Gemini CLI extensions |
 | `plugin.json`, `mcp.json`, `skills/` | ChatGPT and Codex plugins (Agent Plugins format) |
 | `.claude-plugin/plugin.json`, `.mcp.json` | Claude Code plugins |
+| `glama.json` | Glama directory |
 
 ## Support
 
