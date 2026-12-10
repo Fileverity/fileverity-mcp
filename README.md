@@ -33,7 +33,7 @@ Reports from `verify_image` and `verify_document` include a link to a public pag
 
 Add the server URL in your client and sign in to Fileverity when the browser opens. You do not need an API key.
 
-**Claude** (web, desktop, mobile): open [Customize → Connectors](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
+**Claude** (web, desktop, mobile): open [Fileverity in the Claude directory](https://claude.ai/plugins/id/plugin_01GCaFgx2hVEt1rbYMx98RLF?via=directory), connect it and sign in. To add it by its URL instead, open [Customize → Connectors](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
 
 **ChatGPT**: open [chatgpt.com/plugins](https://chatgpt.com/plugins), select the plus button, choose **Add custom MCP server**, enter the URL and keep OAuth.
 
