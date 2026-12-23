@@ -35,7 +35,7 @@ Add the server URL in your client and sign in to Fileverity when the browser ope
 
 **Claude** (web, desktop, mobile): open [Fileverity in the Claude directory](https://claude.ai/plugins/id/plugin_01GCaFgx2hVEt1rbYMx98RLF?via=directory), connect it and sign in. To add it by its URL instead, open [Customize → Connectors](https://claude.ai/customize/connectors), select **Add**, then **Add custom connector**, and enter the URL.
 
-**ChatGPT**: open [chatgpt.com/plugins](https://chatgpt.com/plugins), select the plus button, choose **Add custom MCP server**, enter the URL and keep OAuth.
+**ChatGPT**: open [Fileverity in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b1b2a968f148191a33914c993445167), select **Install plugin** and sign in. To add it by its URL instead, open [chatgpt.com/plugins](https://chatgpt.com/plugins), select the plus button, choose **Add custom MCP server**, enter the URL and keep OAuth.
 
 **Claude Code**
 
