@@ -1,5 +1,7 @@
 # Fileverity MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/fileverity-com-en-mcp-9308b5e7/badge.svg)](https://www.tensorblock.co/mcp/servers/fileverity-com-en-mcp-9308b5e7)
+
 [Fileverity](https://fileverity.com) checks whether text, images, documents and voice recordings are AI-generated or have been altered. The Fileverity MCP server gives AI assistants and coding agents the same checks as tools, over the [Model Context Protocol](https://modelcontextprotocol.io).
 
 ```
